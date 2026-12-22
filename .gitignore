@@ -1,0 +1,9 @@
+*.o
+*.exe
+*.out
+*.app
+*.pro.user*
+Makefile*
+/build*/
+.DS_Store
+.vscode/
